@@ -9,14 +9,15 @@ count();
 // secont question's ansower
 const numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
 let add = 0;
-for(let i = 0; i <= numbers.length; i ++){
-    if(i % 2 == 0){
-        add += i;
+for(let i = 0; i < numbers.length; i++){
+    if(numbers[i] % 2 === 0){
+        add += numbers[i];
     };
 }
 console.log(add)
 
 
+// third question's ansower
 let students = {
     name : "Qrbn",
     age : 25,
@@ -24,7 +25,7 @@ let students = {
 
 }
 function update() {
-    students.University = 'kabul';
+    students.university = 'kabul';
     console.log(students)
 };
 update();
